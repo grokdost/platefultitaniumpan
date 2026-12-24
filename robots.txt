@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://platefultitaniumpan.onrender.com/sitemap.xml
